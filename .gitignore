@@ -1,0 +1,14 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+.vs/
+.idea/
+*.sln
+*.suo
+*.sdf
+*.VC.db
+*.opensdf
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
